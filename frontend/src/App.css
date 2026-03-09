@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "./styles/signatureFonts.css";
+
+/* Optional: shake animation utility */
+.shake {
+  animation: shake 0.4s;
+}
